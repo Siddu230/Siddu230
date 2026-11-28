@@ -1,4 +1,3 @@
-![Totals Hits](https://komarev.com/ghpvc/?username=siddu230&style=flat&color=orange&label=PROFILE+VIEWS)
 <h1 align="center">
    Hello! This is SIDDARDHA
 </h1>
